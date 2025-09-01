@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.buttonborder{
+    border: solid black 1px;
+}
